@@ -24,7 +24,8 @@ Interesting sites with multiple references are:
 - [Busmaps (aka GTFS.pro)](https://busmaps.com/en/france) who also have 'improved' datasets, probably cleaned and consistency-checked, often much smaller zip and thus quicker in unpacking. **Updated 2025: busmaps seems to have become more commercial and removed the visibility to the GTFS files, use the link and change the country for yours....for now (!) this works**
 - [Mobility Database](https://mobilitydatabase.org/)
 
-**_Note: verify the individual datasources as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro providing better data till now_**
+> [!NOTE]
+> Verify the individual datasources as quite a few of them have proven to be incomplete or incorrect. This is not the responsibility of the above sites, but I found busmaps/gtfs.pro providing better data till now.
 
 
 **Sources working/tested with GTFS2, non-exhaustive** **_(links may change over time, please report if missing/erroneous)_**
